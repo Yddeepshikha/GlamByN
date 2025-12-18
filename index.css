@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+}
+
+
+ .hero {
+  height: 100vh; /* full screen height */
+  background-image: url("gl.png"); /* your image */
+  background-size: cover;      /* image full cover */
+  background-position: center; /* image center */
+  background-repeat: no-repeat;
+
+
+
+.overlay {
+  background: rgba(255,255,255,0.20);
+  height: 100%;
+  padding: 10px;
+  text-align: center;
+}
+
+h1 {
+  color: #b08d57;
+  font-style: italic;
+}
+
+h2 {
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+ 
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  background: rgba(255,255,255,0.30);
+  padding: 5px;
+  width: 280px;
+
+  border-radius: 6px;
+}
+
+ .cta {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 30px;
+font-family: 'Playfair Display', serif;
+
+        margin-bottom: 15px;
+
+
+
+    }
+/* 
+    .cta p {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      margin-bottom: 15px;
+    } */
+
+    
+
+button {
+  margin-top: 30px;
+  padding: 12px 30px;
+  border: none;
+  background: #2e7d32;
+  color: white;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+ }
